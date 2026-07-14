@@ -1,0 +1,488 @@
+[
+  {
+    "topicId": "math-matrix-multiplication",
+    "prerequisiteId": "math-scalars-vectors-and-matrices",
+    "strength": "hard",
+    "reason": "Matrix multiplication builds on Scalars, vectors, and matrices to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "math-vector-spaces",
+    "prerequisiteId": "math-matrix-multiplication",
+    "strength": "hard",
+    "reason": "Vector spaces builds on Matrix multiplication to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "math-eigenvalues-and-eigenvectors",
+    "prerequisiteId": "math-vector-spaces",
+    "strength": "hard",
+    "reason": "Eigenvalues and eigenvectors builds on Vector spaces to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "math-probability-distributions",
+    "prerequisiteId": "math-eigenvalues-and-eigenvectors",
+    "strength": "hard",
+    "reason": "Probability distributions builds on Eigenvalues and eigenvectors to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "math-conditional-probability",
+    "prerequisiteId": "math-probability-distributions",
+    "strength": "hard",
+    "reason": "Conditional probability builds on Probability distributions to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "math-bayes-theorem",
+    "prerequisiteId": "math-conditional-probability",
+    "strength": "hard",
+    "reason": "Bayes\u2019 theorem builds on Conditional probability to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "math-expectation-and-variance",
+    "prerequisiteId": "math-bayes-theorem",
+    "strength": "hard",
+    "reason": "Expectation and variance builds on Bayes\u2019 theorem to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "math-maximum-likelihood-estimation",
+    "prerequisiteId": "math-expectation-and-variance",
+    "strength": "hard",
+    "reason": "Maximum likelihood estimation builds on Expectation and variance to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "math-gradients",
+    "prerequisiteId": "math-maximum-likelihood-estimation",
+    "strength": "hard",
+    "reason": "Gradients builds on Maximum likelihood estimation to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "math-partial-derivatives",
+    "prerequisiteId": "math-gradients",
+    "strength": "hard",
+    "reason": "Partial derivatives builds on Gradients to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "math-chain-rule",
+    "prerequisiteId": "math-partial-derivatives",
+    "strength": "hard",
+    "reason": "Chain rule builds on Partial derivatives to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "math-gradient-descent",
+    "prerequisiteId": "math-chain-rule",
+    "strength": "hard",
+    "reason": "Gradient descent builds on Chain rule to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "math-convex-optimization",
+    "prerequisiteId": "math-gradient-descent",
+    "strength": "hard",
+    "reason": "Convex optimization builds on Gradient descent to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "math-information-entropy",
+    "prerequisiteId": "math-convex-optimization",
+    "strength": "hard",
+    "reason": "Information entropy builds on Convex optimization to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "ml-train-validation-and-test-splits",
+    "prerequisiteId": "ml-supervised-learning",
+    "strength": "hard",
+    "reason": "Train, validation, and test splits builds on Supervised learning to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "ml-linear-regression",
+    "prerequisiteId": "ml-train-validation-and-test-splits",
+    "strength": "hard",
+    "reason": "Linear regression builds on Train, validation, and test splits to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "ml-logistic-regression",
+    "prerequisiteId": "ml-linear-regression",
+    "strength": "hard",
+    "reason": "Logistic regression builds on Linear regression to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "ml-loss-functions",
+    "prerequisiteId": "ml-logistic-regression",
+    "strength": "hard",
+    "reason": "Loss functions builds on Logistic regression to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "ml-regularization",
+    "prerequisiteId": "ml-loss-functions",
+    "strength": "hard",
+    "reason": "Regularization builds on Loss functions to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "ml-decision-trees",
+    "prerequisiteId": "ml-regularization",
+    "strength": "hard",
+    "reason": "Decision trees builds on Regularization to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "ml-random-forests",
+    "prerequisiteId": "ml-decision-trees",
+    "strength": "hard",
+    "reason": "Random forests builds on Decision trees to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "ml-support-vector-machines",
+    "prerequisiteId": "ml-random-forests",
+    "strength": "hard",
+    "reason": "Support vector machines builds on Random forests to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "ml-principal-component-analysis",
+    "prerequisiteId": "ml-support-vector-machines",
+    "strength": "hard",
+    "reason": "Principal component analysis builds on Support vector machines to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "dl-multilayer-perceptrons",
+    "prerequisiteId": "dl-perceptrons",
+    "strength": "hard",
+    "reason": "Multilayer perceptrons builds on Perceptrons to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "dl-activation-functions",
+    "prerequisiteId": "dl-multilayer-perceptrons",
+    "strength": "hard",
+    "reason": "Activation functions builds on Multilayer perceptrons to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "dl-backpropagation",
+    "prerequisiteId": "dl-activation-functions",
+    "strength": "hard",
+    "reason": "Backpropagation builds on Activation functions to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "dl-weight-initialization",
+    "prerequisiteId": "dl-backpropagation",
+    "strength": "hard",
+    "reason": "Weight initialization builds on Backpropagation to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "dl-batch-normalization",
+    "prerequisiteId": "dl-weight-initialization",
+    "strength": "hard",
+    "reason": "Batch normalization builds on Weight initialization to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "dl-dropout",
+    "prerequisiteId": "dl-batch-normalization",
+    "strength": "hard",
+    "reason": "Dropout builds on Batch normalization to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "dl-convolutional-neural-networks",
+    "prerequisiteId": "dl-dropout",
+    "strength": "hard",
+    "reason": "Convolutional neural networks builds on Dropout to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "dl-recurrent-neural-networks",
+    "prerequisiteId": "dl-convolutional-neural-networks",
+    "strength": "hard",
+    "reason": "Recurrent neural networks builds on Convolutional neural networks to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "dl-embeddings",
+    "prerequisiteId": "dl-recurrent-neural-networks",
+    "strength": "hard",
+    "reason": "Embeddings builds on Recurrent neural networks to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "dl-autoencoders",
+    "prerequisiteId": "dl-embeddings",
+    "strength": "hard",
+    "reason": "Autoencoders builds on Embeddings to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "dl-representation-learning",
+    "prerequisiteId": "dl-autoencoders",
+    "strength": "hard",
+    "reason": "Representation learning builds on Autoencoders to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "nlp-bag-of-words",
+    "prerequisiteId": "nlp-text-normalization",
+    "strength": "hard",
+    "reason": "Bag of words builds on Text normalization to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "nlp-tf-idf",
+    "prerequisiteId": "nlp-bag-of-words",
+    "strength": "hard",
+    "reason": "TF-IDF builds on Bag of words to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "nlp-n-grams",
+    "prerequisiteId": "nlp-tf-idf",
+    "strength": "hard",
+    "reason": "N-grams builds on TF-IDF to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "nlp-word-embeddings",
+    "prerequisiteId": "nlp-n-grams",
+    "strength": "hard",
+    "reason": "Word embeddings builds on N-grams to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "nlp-sequence-modeling",
+    "prerequisiteId": "nlp-word-embeddings",
+    "strength": "hard",
+    "reason": "Sequence modeling builds on Word embeddings to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "nlp-language-modeling",
+    "prerequisiteId": "nlp-sequence-modeling",
+    "strength": "hard",
+    "reason": "Language modeling builds on Sequence modeling to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "llm-byte-pair-encoding",
+    "prerequisiteId": "llm-tokenization",
+    "strength": "hard",
+    "reason": "Byte pair encoding builds on Tokenization to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "llm-positional-encoding",
+    "prerequisiteId": "llm-byte-pair-encoding",
+    "strength": "hard",
+    "reason": "Positional encoding builds on Byte pair encoding to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "llm-self-attention",
+    "prerequisiteId": "llm-positional-encoding",
+    "strength": "hard",
+    "reason": "Self-attention builds on Positional encoding to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "llm-scaled-dot-product-attention",
+    "prerequisiteId": "llm-self-attention",
+    "strength": "hard",
+    "reason": "Scaled dot-product attention builds on Self-attention to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "llm-multi-head-attention",
+    "prerequisiteId": "llm-scaled-dot-product-attention",
+    "strength": "hard",
+    "reason": "Multi-head attention builds on Scaled dot-product attention to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "llm-transformer-architecture",
+    "prerequisiteId": "llm-multi-head-attention",
+    "strength": "hard",
+    "reason": "Transformer architecture builds on Multi-head attention to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "llm-pretraining",
+    "prerequisiteId": "llm-transformer-architecture",
+    "strength": "hard",
+    "reason": "Pretraining builds on Transformer architecture to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "llm-instruction-tuning",
+    "prerequisiteId": "llm-pretraining",
+    "strength": "hard",
+    "reason": "Instruction tuning builds on Pretraining to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "llm-retrieval-augmented-generation",
+    "prerequisiteId": "llm-instruction-tuning",
+    "strength": "hard",
+    "reason": "Retrieval-augmented generation builds on Instruction tuning to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "llm-preference-optimization",
+    "prerequisiteId": "llm-retrieval-augmented-generation",
+    "strength": "hard",
+    "reason": "Preference optimization builds on Retrieval-augmented generation to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "systems-throughput",
+    "prerequisiteId": "systems-inference-latency",
+    "strength": "hard",
+    "reason": "Throughput builds on Inference latency to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "systems-quantization",
+    "prerequisiteId": "systems-throughput",
+    "strength": "hard",
+    "reason": "Quantization builds on Throughput to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "systems-model-evaluation",
+    "prerequisiteId": "systems-quantization",
+    "strength": "hard",
+    "reason": "Model evaluation builds on Quantization to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "systems-retrieval-evaluation",
+    "prerequisiteId": "systems-model-evaluation",
+    "strength": "hard",
+    "reason": "Retrieval evaluation builds on Model evaluation to extend the same conceptual sequence with additional structure."
+  },
+  {
+    "topicId": "math-expectation-and-variance",
+    "prerequisiteId": "math-probability-distributions",
+    "strength": "hard",
+    "reason": "Expectation and variance requires Probability distributions because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "math-maximum-likelihood-estimation",
+    "prerequisiteId": "math-probability-distributions",
+    "strength": "hard",
+    "reason": "Maximum likelihood estimation requires Probability distributions because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "math-gradient-descent",
+    "prerequisiteId": "math-gradients",
+    "strength": "hard",
+    "reason": "Gradient descent requires Gradients because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "math-gradient-descent",
+    "prerequisiteId": "math-partial-derivatives",
+    "strength": "hard",
+    "reason": "Gradient descent requires Partial derivatives because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "ml-linear-regression",
+    "prerequisiteId": "math-gradient-descent",
+    "strength": "hard",
+    "reason": "Linear regression requires Gradient descent because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "ml-logistic-regression",
+    "prerequisiteId": "math-maximum-likelihood-estimation",
+    "strength": "hard",
+    "reason": "Logistic regression requires Maximum likelihood estimation because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "ml-support-vector-machines",
+    "prerequisiteId": "math-convex-optimization",
+    "strength": "hard",
+    "reason": "Support vector machines requires Convex optimization because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "ml-principal-component-analysis",
+    "prerequisiteId": "math-eigenvalues-and-eigenvectors",
+    "strength": "hard",
+    "reason": "Principal component analysis requires Eigenvalues and eigenvectors because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "dl-perceptrons",
+    "prerequisiteId": "ml-logistic-regression",
+    "strength": "hard",
+    "reason": "Perceptrons requires Logistic regression because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "dl-backpropagation",
+    "prerequisiteId": "math-chain-rule",
+    "strength": "hard",
+    "reason": "Backpropagation requires Chain rule because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "dl-backpropagation",
+    "prerequisiteId": "dl-multilayer-perceptrons",
+    "strength": "hard",
+    "reason": "Backpropagation requires Multilayer perceptrons because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "dl-embeddings",
+    "prerequisiteId": "math-matrix-multiplication",
+    "strength": "hard",
+    "reason": "Embeddings requires Matrix multiplication because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "dl-representation-learning",
+    "prerequisiteId": "dl-embeddings",
+    "strength": "hard",
+    "reason": "Representation learning requires Embeddings because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "nlp-word-embeddings",
+    "prerequisiteId": "dl-embeddings",
+    "strength": "hard",
+    "reason": "Word embeddings requires Embeddings because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "llm-tokenization",
+    "prerequisiteId": "nlp-text-normalization",
+    "strength": "hard",
+    "reason": "Tokenization requires Text normalization because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "llm-self-attention",
+    "prerequisiteId": "dl-embeddings",
+    "strength": "hard",
+    "reason": "Self-attention requires Embeddings because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "llm-self-attention",
+    "prerequisiteId": "nlp-sequence-modeling",
+    "strength": "hard",
+    "reason": "Self-attention requires Sequence modeling because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "llm-transformer-architecture",
+    "prerequisiteId": "llm-positional-encoding",
+    "strength": "hard",
+    "reason": "Transformer architecture requires Positional encoding because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "llm-pretraining",
+    "prerequisiteId": "nlp-language-modeling",
+    "strength": "hard",
+    "reason": "Pretraining requires Language modeling because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "llm-retrieval-augmented-generation",
+    "prerequisiteId": "dl-embeddings",
+    "strength": "hard",
+    "reason": "Retrieval-augmented generation requires Embeddings because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "llm-retrieval-augmented-generation",
+    "prerequisiteId": "llm-tokenization",
+    "strength": "hard",
+    "reason": "Retrieval-augmented generation requires Tokenization because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "llm-preference-optimization",
+    "prerequisiteId": "llm-instruction-tuning",
+    "strength": "hard",
+    "reason": "Preference optimization requires Instruction tuning because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "systems-quantization",
+    "prerequisiteId": "math-matrix-multiplication",
+    "strength": "hard",
+    "reason": "Quantization requires Matrix multiplication because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "systems-quantization",
+    "prerequisiteId": "llm-transformer-architecture",
+    "strength": "hard",
+    "reason": "Quantization requires Transformer architecture because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "systems-inference-latency",
+    "prerequisiteId": "llm-transformer-architecture",
+    "strength": "hard",
+    "reason": "Inference latency requires Transformer architecture because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "systems-model-evaluation",
+    "prerequisiteId": "ml-train-validation-and-test-splits",
+    "strength": "hard",
+    "reason": "Model evaluation requires Train, validation, and test splits because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  },
+  {
+    "topicId": "systems-retrieval-evaluation",
+    "prerequisiteId": "llm-retrieval-augmented-generation",
+    "strength": "hard",
+    "reason": "Retrieval evaluation requires Retrieval-augmented generation because the later concept uses its definitions, operations, or evaluation assumptions directly."
+  }
+]

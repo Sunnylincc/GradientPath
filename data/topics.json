@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "math-scalars-vectors-and-matrices",
+    "slug": "scalars-vectors-and-matrices",
+    "name": "Scalars, vectors, and matrices",
+    "domain": "math",
+    "subdomain": "math",
+    "type": "mathematical",
+    "difficulty": "beginner",
+    "summary": "Scalars, vectors, and matrices is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding scalars, vectors, and matrices makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/mathematics/scalars-vectors-and-matrices.mdx",
+    "tags": [
+      "math",
+      "scalars"
+    ],
+    "aliases": [
+      "Scalars, vectors, and matrices"
+    ]
+  },
+  {
+    "id": "math-matrix-multiplication",
+    "slug": "matrix-multiplication",
+    "name": "Matrix multiplication",
+    "domain": "math",
+    "subdomain": "math",
+    "type": "mathematical",
+    "difficulty": "beginner",
+    "summary": "Matrix multiplication is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding matrix multiplication makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/mathematics/matrix-multiplication.mdx",
+    "tags": [
+      "math",
+      "matrix"
+    ],
+    "aliases": [
+      "Matrix multiplication"
+    ]
+  },
+  {
+    "id": "math-vector-spaces",
+    "slug": "vector-spaces",
+    "name": "Vector spaces",
+    "domain": "math",
+    "subdomain": "math",
+    "type": "mathematical",
+    "difficulty": "beginner",
+    "summary": "Vector spaces is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding vector spaces makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/mathematics/vector-spaces.mdx",
+    "tags": [
+      "math",
+      "vector"
+    ],
+    "aliases": [
+      "Vector spaces"
+    ]
+  },
+  {
+    "id": "math-eigenvalues-and-eigenvectors",
+    "slug": "eigenvalues-and-eigenvectors",
+    "name": "Eigenvalues and eigenvectors",
+    "domain": "math",
+    "subdomain": "math",
+    "type": "mathematical",
+    "difficulty": "beginner",
+    "summary": "Eigenvalues and eigenvectors is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding eigenvalues and eigenvectors makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/mathematics/eigenvalues-and-eigenvectors.mdx",
+    "tags": [
+      "math",
+      "eigenvalues"
+    ],
+    "aliases": [
+      "Eigenvalues and eigenvectors"
+    ]
+  },
+  {
+    "id": "math-probability-distributions",
+    "slug": "probability-distributions",
+    "name": "Probability distributions",
+    "domain": "math",
+    "subdomain": "math",
+    "type": "mathematical",
+    "difficulty": "beginner",
+    "summary": "Probability distributions is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding probability distributions makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/mathematics/probability-distributions.mdx",
+    "tags": [
+      "math",
+      "probability"
+    ],
+    "aliases": [
+      "Probability distributions"
+    ]
+  },
+  {
+    "id": "math-conditional-probability",
+    "slug": "conditional-probability",
+    "name": "Conditional probability",
+    "domain": "math",
+    "subdomain": "math",
+    "type": "mathematical",
+    "difficulty": "intermediate",
+    "summary": "Conditional probability is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding conditional probability makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/mathematics/conditional-probability.mdx",
+    "tags": [
+      "math",
+      "conditional"
+    ],
+    "aliases": [
+      "Conditional probability"
+    ]
+  },
+  {
+    "id": "math-bayes-theorem",
+    "slug": "bayes-theorem",
+    "name": "Bayes\u2019 theorem",
+    "domain": "math",
+    "subdomain": "math",
+    "type": "mathematical",
+    "difficulty": "intermediate",
+    "summary": "Bayes\u2019 theorem is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding bayes\u2019 theorem makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 35,
+    "contentPath": "content/mathematics/bayes-theorem.mdx",
+    "tags": [
+      "math",
+      "bayes"
+    ],
+    "aliases": [
+      "Bayes' theorem"
+    ]
+  },
+  {
+    "id": "math-expectation-and-variance",
+    "slug": "expectation-and-variance",
+    "name": "Expectation and variance",
+    "domain": "math",
+    "subdomain": "math",
+    "type": "mathematical",
+    "difficulty": "intermediate",
+    "summary": "Expectation and variance is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding expectation and variance makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/mathematics/expectation-and-variance.mdx",
+    "tags": [
+      "math",
+      "expectation"
+    ],
+    "aliases": [
+      "Expectation and variance"
+    ]
+  },
+  {
+    "id": "math-maximum-likelihood-estimation",
+    "slug": "maximum-likelihood-estimation",
+    "name": "Maximum likelihood estimation",
+    "domain": "math",
+    "subdomain": "math",
+    "type": "mathematical",
+    "difficulty": "intermediate",
+    "summary": "Maximum likelihood estimation is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding maximum likelihood estimation makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/mathematics/maximum-likelihood-estimation.mdx",
+    "tags": [
+      "math",
+      "maximum"
+    ],
+    "aliases": [
+      "Maximum likelihood estimation"
+    ]
+  },
+  {
+    "id": "math-gradients",
+    "slug": "gradients",
+    "name": "Gradients",
+    "domain": "math",
+    "subdomain": "math",
+    "type": "mathematical",
+    "difficulty": "intermediate",
+    "summary": "Gradients is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding gradients makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/mathematics/gradients.mdx",
+    "tags": [
+      "math",
+      "gradients"
+    ],
+    "aliases": [
+      "Gradients"
+    ]
+  },
+  {
+    "id": "math-partial-derivatives",
+    "slug": "partial-derivatives",
+    "name": "Partial derivatives",
+    "domain": "math",
+    "subdomain": "math",
+    "type": "mathematical",
+    "difficulty": "intermediate",
+    "summary": "Partial derivatives is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding partial derivatives makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/mathematics/partial-derivatives.mdx",
+    "tags": [
+      "math",
+      "partial"
+    ],
+    "aliases": [
+      "Partial derivatives"
+    ]
+  },
+  {
+    "id": "math-chain-rule",
+    "slug": "chain-rule",
+    "name": "Chain rule",
+    "domain": "math",
+    "subdomain": "math",
+    "type": "mathematical",
+    "difficulty": "advanced",
+    "summary": "Chain rule is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding chain rule makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/mathematics/chain-rule.mdx",
+    "tags": [
+      "math",
+      "chain"
+    ],
+    "aliases": [
+      "Chain rule"
+    ]
+  },
+  {
+    "id": "math-gradient-descent",
+    "slug": "gradient-descent",
+    "name": "Gradient descent",
+    "domain": "math",
+    "subdomain": "math",
+    "type": "mathematical",
+    "difficulty": "advanced",
+    "summary": "Gradient descent is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding gradient descent makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 35,
+    "contentPath": "content/mathematics/gradient-descent.mdx",
+    "tags": [
+      "math",
+      "gradient"
+    ],
+    "aliases": [
+      "Gradient descent"
+    ]
+  },
+  {
+    "id": "math-convex-optimization",
+    "slug": "convex-optimization",
+    "name": "Convex optimization",
+    "domain": "math",
+    "subdomain": "math",
+    "type": "mathematical",
+    "difficulty": "advanced",
+    "summary": "Convex optimization is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding convex optimization makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/mathematics/convex-optimization.mdx",
+    "tags": [
+      "math",
+      "convex"
+    ],
+    "aliases": [
+      "Convex optimization"
+    ]
+  },
+  {
+    "id": "math-information-entropy",
+    "slug": "information-entropy",
+    "name": "Information entropy",
+    "domain": "math",
+    "subdomain": "math",
+    "type": "mathematical",
+    "difficulty": "advanced",
+    "summary": "Information entropy is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding information entropy makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/mathematics/information-entropy.mdx",
+    "tags": [
+      "math",
+      "information"
+    ],
+    "aliases": [
+      "Information entropy"
+    ]
+  },
+  {
+    "id": "ml-supervised-learning",
+    "slug": "supervised-learning",
+    "name": "Supervised learning",
+    "domain": "ml",
+    "subdomain": "ml",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "Supervised learning is a core concept in Classical Machine Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding supervised learning makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/machine-learning/supervised-learning.mdx",
+    "tags": [
+      "ml",
+      "supervised"
+    ],
+    "aliases": [
+      "Supervised learning"
+    ]
+  },
+  {
+    "id": "ml-train-validation-and-test-splits",
+    "slug": "train-validation-and-test-splits",
+    "name": "Train, validation, and test splits",
+    "domain": "ml",
+    "subdomain": "ml",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "Train, validation, and test splits is a core concept in Classical Machine Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding train, validation, and test splits makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/machine-learning/train-validation-and-test-splits.mdx",
+    "tags": [
+      "ml",
+      "train"
+    ],
+    "aliases": [
+      "Train, validation, and test splits"
+    ]
+  },
+  {
+    "id": "ml-linear-regression",
+    "slug": "linear-regression",
+    "name": "Linear regression",
+    "domain": "ml",
+    "subdomain": "ml",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "Linear regression is a core concept in Classical Machine Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding linear regression makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/machine-learning/linear-regression.mdx",
+    "tags": [
+      "ml",
+      "linear"
+    ],
+    "aliases": [
+      "Linear regression"
+    ]
+  },
+  {
+    "id": "ml-logistic-regression",
+    "slug": "logistic-regression",
+    "name": "Logistic regression",
+    "domain": "ml",
+    "subdomain": "ml",
+    "type": "conceptual-and-mathematical",
+    "difficulty": "beginner",
+    "summary": "Logistic regression is a core concept in Classical Machine Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding logistic regression makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 35,
+    "contentPath": "content/machine-learning/logistic-regression.mdx",
+    "tags": [
+      "ml",
+      "logistic"
+    ],
+    "aliases": [
+      "Logistic regression"
+    ]
+  },
+  {
+    "id": "ml-loss-functions",
+    "slug": "loss-functions",
+    "name": "Loss functions",
+    "domain": "ml",
+    "subdomain": "ml",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "Loss functions is a core concept in Classical Machine Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding loss functions makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/machine-learning/loss-functions.mdx",
+    "tags": [
+      "ml",
+      "loss"
+    ],
+    "aliases": [
+      "Loss functions"
+    ]
+  },
+  {
+    "id": "ml-regularization",
+    "slug": "regularization",
+    "name": "Regularization",
+    "domain": "ml",
+    "subdomain": "ml",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Regularization is a core concept in Classical Machine Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding regularization makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/machine-learning/regularization.mdx",
+    "tags": [
+      "ml",
+      "regularization"
+    ],
+    "aliases": [
+      "Regularization"
+    ]
+  },
+  {
+    "id": "ml-decision-trees",
+    "slug": "decision-trees",
+    "name": "Decision trees",
+    "domain": "ml",
+    "subdomain": "ml",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Decision trees is a core concept in Classical Machine Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding decision trees makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/machine-learning/decision-trees.mdx",
+    "tags": [
+      "ml",
+      "decision"
+    ],
+    "aliases": [
+      "Decision trees"
+    ]
+  },
+  {
+    "id": "ml-random-forests",
+    "slug": "random-forests",
+    "name": "Random forests",
+    "domain": "ml",
+    "subdomain": "ml",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Random forests is a core concept in Classical Machine Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding random forests makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/machine-learning/random-forests.mdx",
+    "tags": [
+      "ml",
+      "random"
+    ],
+    "aliases": [
+      "Random forests"
+    ]
+  },
+  {
+    "id": "ml-support-vector-machines",
+    "slug": "support-vector-machines",
+    "name": "Support vector machines",
+    "domain": "ml",
+    "subdomain": "ml",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Support vector machines is a core concept in Classical Machine Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding support vector machines makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/machine-learning/support-vector-machines.mdx",
+    "tags": [
+      "ml",
+      "support"
+    ],
+    "aliases": [
+      "Support vector machines"
+    ]
+  },
+  {
+    "id": "ml-principal-component-analysis",
+    "slug": "principal-component-analysis",
+    "name": "Principal component analysis",
+    "domain": "ml",
+    "subdomain": "ml",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Principal component analysis is a core concept in Classical Machine Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding principal component analysis makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/machine-learning/principal-component-analysis.mdx",
+    "tags": [
+      "ml",
+      "principal"
+    ],
+    "aliases": [
+      "Principal component analysis"
+    ]
+  },
+  {
+    "id": "dl-perceptrons",
+    "slug": "perceptrons",
+    "name": "Perceptrons",
+    "domain": "dl",
+    "subdomain": "dl",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "Perceptrons is a core concept in Deep Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding perceptrons makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/deep-learning/perceptrons.mdx",
+    "tags": [
+      "dl",
+      "perceptrons"
+    ],
+    "aliases": [
+      "Perceptrons"
+    ]
+  },
+  {
+    "id": "dl-multilayer-perceptrons",
+    "slug": "multilayer-perceptrons",
+    "name": "Multilayer perceptrons",
+    "domain": "dl",
+    "subdomain": "dl",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "Multilayer perceptrons is a core concept in Deep Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding multilayer perceptrons makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/deep-learning/multilayer-perceptrons.mdx",
+    "tags": [
+      "dl",
+      "multilayer"
+    ],
+    "aliases": [
+      "Multilayer perceptrons"
+    ]
+  },
+  {
+    "id": "dl-activation-functions",
+    "slug": "activation-functions",
+    "name": "Activation functions",
+    "domain": "dl",
+    "subdomain": "dl",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "Activation functions is a core concept in Deep Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding activation functions makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/deep-learning/activation-functions.mdx",
+    "tags": [
+      "dl",
+      "activation"
+    ],
+    "aliases": [
+      "Activation functions"
+    ]
+  },
+  {
+    "id": "dl-backpropagation",
+    "slug": "backpropagation",
+    "name": "Backpropagation",
+    "domain": "dl",
+    "subdomain": "dl",
+    "type": "conceptual-and-mathematical",
+    "difficulty": "beginner",
+    "summary": "Backpropagation is a core concept in Deep Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding backpropagation makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 35,
+    "contentPath": "content/deep-learning/backpropagation.mdx",
+    "tags": [
+      "dl",
+      "backpropagation"
+    ],
+    "aliases": [
+      "Backpropagation"
+    ]
+  },
+  {
+    "id": "dl-weight-initialization",
+    "slug": "weight-initialization",
+    "name": "Weight initialization",
+    "domain": "dl",
+    "subdomain": "dl",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "Weight initialization is a core concept in Deep Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding weight initialization makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/deep-learning/weight-initialization.mdx",
+    "tags": [
+      "dl",
+      "weight"
+    ],
+    "aliases": [
+      "Weight initialization"
+    ]
+  },
+  {
+    "id": "dl-batch-normalization",
+    "slug": "batch-normalization",
+    "name": "Batch normalization",
+    "domain": "dl",
+    "subdomain": "dl",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Batch normalization is a core concept in Deep Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding batch normalization makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/deep-learning/batch-normalization.mdx",
+    "tags": [
+      "dl",
+      "batch"
+    ],
+    "aliases": [
+      "Batch normalization"
+    ]
+  },
+  {
+    "id": "dl-dropout",
+    "slug": "dropout",
+    "name": "Dropout",
+    "domain": "dl",
+    "subdomain": "dl",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Dropout is a core concept in Deep Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding dropout makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/deep-learning/dropout.mdx",
+    "tags": [
+      "dl",
+      "dropout"
+    ],
+    "aliases": [
+      "Dropout"
+    ]
+  },
+  {
+    "id": "dl-convolutional-neural-networks",
+    "slug": "convolutional-neural-networks",
+    "name": "Convolutional neural networks",
+    "domain": "dl",
+    "subdomain": "dl",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Convolutional neural networks is a core concept in Deep Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding convolutional neural networks makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/deep-learning/convolutional-neural-networks.mdx",
+    "tags": [
+      "dl",
+      "convolutional"
+    ],
+    "aliases": [
+      "Convolutional neural networks"
+    ]
+  },
+  {
+    "id": "dl-recurrent-neural-networks",
+    "slug": "recurrent-neural-networks",
+    "name": "Recurrent neural networks",
+    "domain": "dl",
+    "subdomain": "dl",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Recurrent neural networks is a core concept in Deep Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding recurrent neural networks makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/deep-learning/recurrent-neural-networks.mdx",
+    "tags": [
+      "dl",
+      "recurrent"
+    ],
+    "aliases": [
+      "Recurrent neural networks"
+    ]
+  },
+  {
+    "id": "dl-embeddings",
+    "slug": "embeddings",
+    "name": "Embeddings",
+    "domain": "dl",
+    "subdomain": "dl",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Embeddings is a core concept in Deep Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding embeddings makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 35,
+    "contentPath": "content/deep-learning/embeddings.mdx",
+    "tags": [
+      "dl",
+      "embeddings"
+    ],
+    "aliases": [
+      "Embeddings"
+    ]
+  },
+  {
+    "id": "dl-autoencoders",
+    "slug": "autoencoders",
+    "name": "Autoencoders",
+    "domain": "dl",
+    "subdomain": "dl",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Autoencoders is a core concept in Deep Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding autoencoders makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/deep-learning/autoencoders.mdx",
+    "tags": [
+      "dl",
+      "autoencoders"
+    ],
+    "aliases": [
+      "Autoencoders"
+    ]
+  },
+  {
+    "id": "dl-representation-learning",
+    "slug": "representation-learning",
+    "name": "Representation learning",
+    "domain": "dl",
+    "subdomain": "dl",
+    "type": "conceptual",
+    "difficulty": "advanced",
+    "summary": "Representation learning is a core concept in Deep Learning that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding representation learning makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/deep-learning/representation-learning.mdx",
+    "tags": [
+      "dl",
+      "representation"
+    ],
+    "aliases": [
+      "Representation learning"
+    ]
+  },
+  {
+    "id": "nlp-text-normalization",
+    "slug": "text-normalization",
+    "name": "Text normalization",
+    "domain": "nlp",
+    "subdomain": "nlp",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "Text normalization is a core concept in Natural Language Processing that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding text normalization makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/natural-language-processing/text-normalization.mdx",
+    "tags": [
+      "nlp",
+      "text"
+    ],
+    "aliases": [
+      "Text normalization"
+    ]
+  },
+  {
+    "id": "nlp-bag-of-words",
+    "slug": "bag-of-words",
+    "name": "Bag of words",
+    "domain": "nlp",
+    "subdomain": "nlp",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "Bag of words is a core concept in Natural Language Processing that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding bag of words makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/natural-language-processing/bag-of-words.mdx",
+    "tags": [
+      "nlp",
+      "bag"
+    ],
+    "aliases": [
+      "Bag of words"
+    ]
+  },
+  {
+    "id": "nlp-tf-idf",
+    "slug": "tf-idf",
+    "name": "TF-IDF",
+    "domain": "nlp",
+    "subdomain": "nlp",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "TF-IDF is a core concept in Natural Language Processing that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding tf-idf makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 35,
+    "contentPath": "content/natural-language-processing/tf-idf.mdx",
+    "tags": [
+      "nlp",
+      "tf"
+    ],
+    "aliases": [
+      "TF-IDF"
+    ]
+  },
+  {
+    "id": "nlp-n-grams",
+    "slug": "n-grams",
+    "name": "N-grams",
+    "domain": "nlp",
+    "subdomain": "nlp",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "N-grams is a core concept in Natural Language Processing that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding n-grams makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/natural-language-processing/n-grams.mdx",
+    "tags": [
+      "nlp",
+      "n"
+    ],
+    "aliases": [
+      "N-grams"
+    ]
+  },
+  {
+    "id": "nlp-word-embeddings",
+    "slug": "word-embeddings",
+    "name": "Word embeddings",
+    "domain": "nlp",
+    "subdomain": "nlp",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "Word embeddings is a core concept in Natural Language Processing that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding word embeddings makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/natural-language-processing/word-embeddings.mdx",
+    "tags": [
+      "nlp",
+      "word"
+    ],
+    "aliases": [
+      "Word embeddings"
+    ]
+  },
+  {
+    "id": "nlp-sequence-modeling",
+    "slug": "sequence-modeling",
+    "name": "Sequence modeling",
+    "domain": "nlp",
+    "subdomain": "nlp",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Sequence modeling is a core concept in Natural Language Processing that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding sequence modeling makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/natural-language-processing/sequence-modeling.mdx",
+    "tags": [
+      "nlp",
+      "sequence"
+    ],
+    "aliases": [
+      "Sequence modeling"
+    ]
+  },
+  {
+    "id": "nlp-language-modeling",
+    "slug": "language-modeling",
+    "name": "Language modeling",
+    "domain": "nlp",
+    "subdomain": "nlp",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Language modeling is a core concept in Natural Language Processing that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding language modeling makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/natural-language-processing/language-modeling.mdx",
+    "tags": [
+      "nlp",
+      "language"
+    ],
+    "aliases": [
+      "Language modeling"
+    ]
+  },
+  {
+    "id": "llm-tokenization",
+    "slug": "tokenization",
+    "name": "Tokenization",
+    "domain": "llm",
+    "subdomain": "llm",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "Tokenization is a core concept in Large Language Models that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding tokenization makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 35,
+    "contentPath": "content/large-language-models/tokenization.mdx",
+    "tags": [
+      "llm",
+      "tokenization"
+    ],
+    "aliases": [
+      "Tokenization"
+    ]
+  },
+  {
+    "id": "llm-byte-pair-encoding",
+    "slug": "byte-pair-encoding",
+    "name": "Byte pair encoding",
+    "domain": "llm",
+    "subdomain": "llm",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "Byte pair encoding is a core concept in Large Language Models that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding byte pair encoding makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/large-language-models/byte-pair-encoding.mdx",
+    "tags": [
+      "llm",
+      "byte"
+    ],
+    "aliases": [
+      "Byte pair encoding"
+    ]
+  },
+  {
+    "id": "llm-positional-encoding",
+    "slug": "positional-encoding",
+    "name": "Positional encoding",
+    "domain": "llm",
+    "subdomain": "llm",
+    "type": "conceptual",
+    "difficulty": "beginner",
+    "summary": "Positional encoding is a core concept in Large Language Models that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding positional encoding makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/large-language-models/positional-encoding.mdx",
+    "tags": [
+      "llm",
+      "positional"
+    ],
+    "aliases": [
+      "Positional encoding"
+    ]
+  },
+  {
+    "id": "llm-self-attention",
+    "slug": "self-attention",
+    "name": "Self-attention",
+    "domain": "llm",
+    "subdomain": "llm",
+    "type": "conceptual-and-mathematical",
+    "difficulty": "beginner",
+    "summary": "Self-attention is a core concept in Large Language Models that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding self-attention makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 35,
+    "contentPath": "content/large-language-models/self-attention.mdx",
+    "tags": [
+      "llm",
+      "self"
+    ],
+    "aliases": [
+      "Self-attention"
+    ]
+  },
+  {
+    "id": "llm-scaled-dot-product-attention",
+    "slug": "scaled-dot-product-attention",
+    "name": "Scaled dot-product attention",
+    "domain": "llm",
+    "subdomain": "llm",
+    "type": "conceptual-and-mathematical",
+    "difficulty": "beginner",
+    "summary": "Scaled dot-product attention is a core concept in Large Language Models that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding scaled dot-product attention makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 35,
+    "contentPath": "content/large-language-models/scaled-dot-product-attention.mdx",
+    "tags": [
+      "llm",
+      "scaled"
+    ],
+    "aliases": [
+      "Scaled dot-product attention"
+    ]
+  },
+  {
+    "id": "llm-multi-head-attention",
+    "slug": "multi-head-attention",
+    "name": "Multi-head attention",
+    "domain": "llm",
+    "subdomain": "llm",
+    "type": "conceptual-and-mathematical",
+    "difficulty": "intermediate",
+    "summary": "Multi-head attention is a core concept in Large Language Models that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding multi-head attention makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 35,
+    "contentPath": "content/large-language-models/multi-head-attention.mdx",
+    "tags": [
+      "llm",
+      "multi"
+    ],
+    "aliases": [
+      "Multi-head attention"
+    ]
+  },
+  {
+    "id": "llm-transformer-architecture",
+    "slug": "transformer-architecture",
+    "name": "Transformer architecture",
+    "domain": "llm",
+    "subdomain": "llm",
+    "type": "conceptual-and-mathematical",
+    "difficulty": "intermediate",
+    "summary": "Transformer architecture is a core concept in Large Language Models that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding transformer architecture makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 35,
+    "contentPath": "content/large-language-models/transformer-architecture.mdx",
+    "tags": [
+      "llm",
+      "transformer"
+    ],
+    "aliases": [
+      "Transformer architecture"
+    ]
+  },
+  {
+    "id": "llm-pretraining",
+    "slug": "pretraining",
+    "name": "Pretraining",
+    "domain": "llm",
+    "subdomain": "llm",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Pretraining is a core concept in Large Language Models that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding pretraining makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 35,
+    "contentPath": "content/large-language-models/pretraining.mdx",
+    "tags": [
+      "llm",
+      "pretraining"
+    ],
+    "aliases": [
+      "Pretraining"
+    ]
+  },
+  {
+    "id": "llm-instruction-tuning",
+    "slug": "instruction-tuning",
+    "name": "Instruction tuning",
+    "domain": "llm",
+    "subdomain": "llm",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Instruction tuning is a core concept in Large Language Models that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding instruction tuning makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/large-language-models/instruction-tuning.mdx",
+    "tags": [
+      "llm",
+      "instruction"
+    ],
+    "aliases": [
+      "Instruction tuning"
+    ]
+  },
+  {
+    "id": "llm-retrieval-augmented-generation",
+    "slug": "retrieval-augmented-generation",
+    "name": "Retrieval-augmented generation",
+    "domain": "llm",
+    "subdomain": "llm",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Retrieval-augmented generation is a core concept in Large Language Models that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding retrieval-augmented generation makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 35,
+    "contentPath": "content/large-language-models/retrieval-augmented-generation.mdx",
+    "tags": [
+      "llm",
+      "retrieval"
+    ],
+    "aliases": [
+      "Retrieval-augmented generation"
+    ]
+  },
+  {
+    "id": "llm-preference-optimization",
+    "slug": "preference-optimization",
+    "name": "Preference optimization",
+    "domain": "llm",
+    "subdomain": "llm",
+    "type": "conceptual",
+    "difficulty": "intermediate",
+    "summary": "Preference optimization is a core concept in Large Language Models that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding preference optimization makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/large-language-models/preference-optimization.mdx",
+    "tags": [
+      "llm",
+      "preference"
+    ],
+    "aliases": [
+      "Preference optimization"
+    ]
+  },
+  {
+    "id": "systems-inference-latency",
+    "slug": "inference-latency",
+    "name": "Inference latency",
+    "domain": "systems",
+    "subdomain": "systems",
+    "type": "implementation",
+    "difficulty": "beginner",
+    "summary": "Inference latency is a core concept in AI Systems and Evaluation that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding inference latency makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/ai-systems/inference-latency.mdx",
+    "tags": [
+      "systems",
+      "inference"
+    ],
+    "aliases": [
+      "Inference latency"
+    ]
+  },
+  {
+    "id": "systems-throughput",
+    "slug": "throughput",
+    "name": "Throughput",
+    "domain": "systems",
+    "subdomain": "systems",
+    "type": "implementation",
+    "difficulty": "beginner",
+    "summary": "Throughput is a core concept in AI Systems and Evaluation that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding throughput makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/ai-systems/throughput.mdx",
+    "tags": [
+      "systems",
+      "throughput"
+    ],
+    "aliases": [
+      "Throughput"
+    ]
+  },
+  {
+    "id": "systems-quantization",
+    "slug": "quantization",
+    "name": "Quantization",
+    "domain": "systems",
+    "subdomain": "systems",
+    "type": "implementation",
+    "difficulty": "beginner",
+    "summary": "Quantization is a core concept in AI Systems and Evaluation that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding quantization makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 35,
+    "contentPath": "content/ai-systems/quantization.mdx",
+    "tags": [
+      "systems",
+      "quantization"
+    ],
+    "aliases": [
+      "Quantization"
+    ]
+  },
+  {
+    "id": "systems-model-evaluation",
+    "slug": "model-evaluation",
+    "name": "Model evaluation",
+    "domain": "systems",
+    "subdomain": "systems",
+    "type": "implementation",
+    "difficulty": "beginner",
+    "summary": "Model evaluation is a core concept in AI Systems and Evaluation that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding model evaluation makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 35,
+    "contentPath": "content/ai-systems/model-evaluation.mdx",
+    "tags": [
+      "systems",
+      "model"
+    ],
+    "aliases": [
+      "Model evaluation"
+    ]
+  },
+  {
+    "id": "systems-retrieval-evaluation",
+    "slug": "retrieval-evaluation",
+    "name": "Retrieval evaluation",
+    "domain": "systems",
+    "subdomain": "systems",
+    "type": "implementation",
+    "difficulty": "beginner",
+    "summary": "Retrieval evaluation is a core concept in AI Systems and Evaluation that helps explain how modern machine learning systems are represented, trained, or evaluated.",
+    "whyItMatters": "Understanding retrieval evaluation makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.",
+    "estimatedMinutes": 18,
+    "contentPath": "content/ai-systems/retrieval-evaluation.mdx",
+    "tags": [
+      "systems",
+      "retrieval"
+    ],
+    "aliases": [
+      "Retrieval evaluation"
+    ]
+  }
+]

@@ -1,0 +1,123 @@
+[
+  {
+    "id": "math-ml",
+    "name": "Mathematics for Machine Learning",
+    "slug": "mathematics-for-machine-learning",
+    "description": "A curated progression for mathematics for machine learning.",
+    "difficulty": "beginner",
+    "estimatedTotalMinutes": 196,
+    "topicIds": [
+      "math-scalars-vectors-and-matrices",
+      "math-matrix-multiplication",
+      "math-probability-distributions",
+      "math-conditional-probability",
+      "math-bayes-theorem",
+      "math-gradients",
+      "math-chain-rule",
+      "math-gradient-descent",
+      "math-convex-optimization"
+    ],
+    "intendedAudience": "Learners who want a structured prerequisite-aware route.",
+    "expectedOutcomes": [
+      "Explain core assumptions",
+      "Connect prerequisites to applications",
+      "Identify next concepts to study"
+    ]
+  },
+  {
+    "id": "classical-ml",
+    "name": "Classical Machine Learning Foundations",
+    "slug": "classical-machine-learning-foundations",
+    "description": "A curated progression for classical machine learning foundations.",
+    "difficulty": "beginner",
+    "estimatedTotalMinutes": 179,
+    "topicIds": [
+      "ml-supervised-learning",
+      "ml-train-validation-and-test-splits",
+      "ml-linear-regression",
+      "ml-logistic-regression",
+      "ml-loss-functions",
+      "ml-regularization",
+      "ml-decision-trees",
+      "ml-random-forests",
+      "ml-support-vector-machines"
+    ],
+    "intendedAudience": "Learners who want a structured prerequisite-aware route.",
+    "expectedOutcomes": [
+      "Explain core assumptions",
+      "Connect prerequisites to applications",
+      "Identify next concepts to study"
+    ]
+  },
+  {
+    "id": "deep-learning",
+    "name": "Deep Learning Foundations",
+    "slug": "deep-learning-foundations",
+    "description": "A curated progression for deep learning foundations.",
+    "difficulty": "intermediate",
+    "estimatedTotalMinutes": 196,
+    "topicIds": [
+      "dl-perceptrons",
+      "dl-multilayer-perceptrons",
+      "dl-activation-functions",
+      "dl-backpropagation",
+      "dl-weight-initialization",
+      "dl-batch-normalization",
+      "dl-dropout",
+      "dl-embeddings",
+      "dl-representation-learning"
+    ],
+    "intendedAudience": "Learners who want a structured prerequisite-aware route.",
+    "expectedOutcomes": [
+      "Explain core assumptions",
+      "Connect prerequisites to applications",
+      "Identify next concepts to study"
+    ]
+  },
+  {
+    "id": "transformers",
+    "name": "Transformers from Scratch",
+    "slug": "transformers-from-scratch",
+    "description": "A curated progression for transformers from scratch.",
+    "difficulty": "advanced",
+    "estimatedTotalMinutes": 281,
+    "topicIds": [
+      "llm-tokenization",
+      "llm-byte-pair-encoding",
+      "dl-embeddings",
+      "llm-positional-encoding",
+      "llm-self-attention",
+      "llm-scaled-dot-product-attention",
+      "llm-multi-head-attention",
+      "llm-transformer-architecture",
+      "llm-pretraining"
+    ],
+    "intendedAudience": "Learners who want a structured prerequisite-aware route.",
+    "expectedOutcomes": [
+      "Explain core assumptions",
+      "Connect prerequisites to applications",
+      "Identify next concepts to study"
+    ]
+  },
+  {
+    "id": "rag",
+    "name": "Retrieval-Augmented Generation",
+    "slug": "retrieval-augmented-generation",
+    "description": "A curated progression for retrieval-augmented generation.",
+    "difficulty": "intermediate",
+    "estimatedTotalMinutes": 158,
+    "topicIds": [
+      "dl-embeddings",
+      "llm-tokenization",
+      "llm-retrieval-augmented-generation",
+      "systems-retrieval-evaluation",
+      "systems-model-evaluation"
+    ],
+    "intendedAudience": "Learners who want a structured prerequisite-aware route.",
+    "expectedOutcomes": [
+      "Explain core assumptions",
+      "Connect prerequisites to applications",
+      "Identify next concepts to study"
+    ]
+  }
+]

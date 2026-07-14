@@ -1,0 +1,3 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';import TopicExplorer from '../../components/TopicExplorer';import{allTopics,allDomains,allDependencies}from'../../lib/data';
+---<BaseLayout title="Topics — GradientPath"><section class="container py-12"><h1 class="text-4xl font-bold">Topics</h1><p>Search and filter the structured concept graph.</p><TopicExplorer client:load topics={allTopics} domains={allDomains} deps={allDependencies}/></section></BaseLayout>

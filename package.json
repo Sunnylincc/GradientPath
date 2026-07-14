@@ -1,0 +1,43 @@
+{
+  "scripts": {
+    "dev": "astro dev",
+    "build": "npm run build:manifest && npm run build:graph && astro build && pagefind --site dist",
+    "preview": "astro preview",
+    "validate": "node scripts/validate-data.mjs",
+    "build:graph": "node scripts/build-graph.mjs",
+    "build:manifest": "node scripts/build-manifest.mjs",
+    "check": "npm run build:manifest && npm run build:graph && npm run validate && tsc --noEmit && astro check && npm run build"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "latest",
+    "@astrojs/react": "latest",
+    "@astrojs/sitemap": "latest",
+    "@tailwindcss/vite": "latest",
+    "astro": "latest",
+    "cytoscape": "latest",
+    "cytoscape-dagre": "latest",
+    "dagre": "latest",
+    "katex": "latest",
+    "lucide-react": "latest",
+    "pagefind": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "remark-math": "latest",
+    "rehype-katex": "latest",
+    "shiki": "latest",
+    "tailwindcss": "latest",
+    "typescript": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "tsx": "latest"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "private": true,
+  "type": "module"
+}
