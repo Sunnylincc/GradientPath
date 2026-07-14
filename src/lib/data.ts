@@ -1,0 +1,4 @@
+import topics from '../../data/topics.json';import deps from '../../data/dependencies.json';import domains from '../../data/domains.json';import paths from '../../data/learning-paths.json';import manifest from '../../data/manifest.json';import type{Topic,Dependency,Domain,LearningPath}from'../types/data';
+export const allTopics=topics as Topic[];export const allDependencies=deps as Dependency[];export const allDomains=domains as Domain[];export const allPaths=paths as LearningPath[];export const siteManifest=manifest;
+export const byId=new Map(allTopics.map(t=>[t.id,t]));export const domainById=new Map(allDomains.map(d=>[d.id,d]));
+export const prereqs=(id:string)=>allDependencies.filter(d=>d.topicId===id).map(d=>byId.get(d.prerequisiteId)!).filter(Boolean);export const unlocks=(id:string)=>allDependencies.filter(d=>d.prerequisiteId===id).map(d=>byId.get(d.topicId)!).filter(Boolean);

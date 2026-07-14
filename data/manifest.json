@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0",
+  "generatedAt": "2026-07-14T15:22:35.949Z",
+  "counts": {
+    "topics": 60,
+    "dependencies": 81,
+    "domains": 6,
+    "learningPaths": 5
+  },
+  "topicsByDomain": {
+    "math": 15,
+    "ml": 10,
+    "dl": 12,
+    "nlp": 7,
+    "llm": 11,
+    "systems": 5
+  },
+  "topicsByDifficulty": {
+    "beginner": 30,
+    "intermediate": 25,
+    "advanced": 5
+  }
+}
