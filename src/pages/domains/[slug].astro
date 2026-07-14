@@ -1,0 +1,4 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';import{allDomains,allTopics}from'../../lib/data';
+export function getStaticPaths(){return allDomains.map(domain=>({params:{slug:domain.slug},props:{domain}}))} const{domain}=Astro.props; const topics=allTopics.filter(t=>t.domain===domain.id);
+---<BaseLayout title={`${domain.name} — GradientPath`} description={domain.description}><section class="container py-12"><h1 class="text-4xl font-bold">{domain.name}</h1><p>{domain.description}</p><div class="grid md:grid-cols-2 gap-4 mt-6">{topics.map(t=><a class="card p-5" href={`/topics/${t.slug}`}><h2 class="font-semibold">{t.name}</h2><p>{t.summary}</p></a>)}</div></section></BaseLayout>

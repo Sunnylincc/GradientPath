@@ -1,0 +1,3 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';import GraphMap from '../components/GraphMap';import{allTopics}from'../lib/data';
+---<BaseLayout title="Knowledge Map — GradientPath"><section class="container py-10"><h1 class="text-4xl font-bold">Knowledge Map</h1><p>Pan, zoom, and inspect the directed prerequisite graph. Arrows point from prerequisite to dependent topic.</p><GraphMap client:only="react"/><details class="mt-6"><summary>Non-visual graph fallback</summary><ul>{allTopics.map(t=><li><a href={`/topics/${t.slug}`}>{t.name}</a></li>)}</ul></details></section></BaseLayout>

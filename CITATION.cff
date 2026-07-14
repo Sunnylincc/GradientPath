@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: GradientPath
+message: If you use GradientPath, please cite this project.
+type: software
+authors:
+  - name: GradientPath contributors
+version: 0.1.0
+license: Apache-2.0
+repository-code: https://github.com/gradient-path/gradient-path

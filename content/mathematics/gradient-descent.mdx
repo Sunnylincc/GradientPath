@@ -1,0 +1,71 @@
+---
+topicId: math-gradient-descent
+title: Gradient descent
+---
+
+## One-sentence summary
+
+Gradient descent is a core concept in Mathematical Foundations that helps explain how modern machine learning systems are represented, trained, or evaluated.
+
+## Why it matters
+
+Understanding gradient descent makes later topics easier because it provides vocabulary, assumptions, or mechanisms used by connected methods.
+
+## Prerequisite concepts
+
+Review the prerequisite panel on this page before studying the details.
+
+## Intuition
+
+Think of Gradient descent as a reusable tool: it constrains how data, parameters, and objectives interact so that later models can be reasoned about precisely.
+
+## Formal definition
+
+A compact formal view is written as $y = f_\theta(x)$ with an objective $\mathcal{L}(\theta)$ chosen for the task. The concept specifies part of $f$, $\theta$, or $\mathcal{L}$.
+
+## Key equations
+
+$$\theta_{t+1} = \theta_t - \eta \nabla_\theta \mathcal{L}(\theta_t)$$
+
+$$p(y \mid x) = \frac{p(x \mid y)p(y)}{p(x)}$$
+
+## Step-by-step worked example
+
+1. Identify the inputs and the quantity to estimate.
+2. Write the relevant representation or objective.
+3. Compute the intermediate values.
+4. Interpret the result in terms of model behavior.
+
+## Implementation example
+
+```python
+import torch
+
+x = torch.tensor([[1.0, 2.0]])
+w = torch.tensor([[0.2], [0.4]], requires_grad=True)
+y = x @ w
+loss = (y - 1.0).pow(2).mean()
+loss.backward()
+print(float(loss), w.grad)
+```
+
+## Common misconceptions
+
+- The concept is not a substitute for checking data assumptions.
+- Mathematical notation does not guarantee a useful implementation.
+- Better training loss does not always imply better deployment behavior.
+
+## Mastery checklist
+
+- Explain the inputs, outputs, and assumptions.
+- Derive or trace the key computation on a small example.
+- Identify at least two later concepts that depend on it.
+
+## What this concept unlocks
+
+This topic supports later work in optimization, representation learning, transformer models, and practical evaluation.
+
+## References
+
+- Christopher M. Bishop, *Pattern Recognition and Machine Learning*, 2006.
+- Ian Goodfellow, Yoshua Bengio, and Aaron Courville, *Deep Learning*, 2016.

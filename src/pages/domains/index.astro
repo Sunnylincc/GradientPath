@@ -1,0 +1,3 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';import{allDomains,allTopics}from'../../lib/data';
+---<BaseLayout title="Domains — GradientPath"><section class="container py-12"><h1 class="text-4xl font-bold">Domains</h1><div class="grid md:grid-cols-2 gap-4 mt-6">{allDomains.map(d=><a class="card p-6" href={`/domains/${d.slug}`}><h2 class="text-2xl font-semibold">{d.name}</h2><p>{d.description}</p><p>{allTopics.filter(t=>t.domain===d.id).length} topics</p></a>)}</div></section></BaseLayout>

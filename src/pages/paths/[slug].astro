@@ -1,0 +1,4 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';import{allPaths,byId}from'../../lib/data';
+export function getStaticPaths(){return allPaths.map(path=>({params:{slug:path.slug},props:{path}}))} const{path}=Astro.props; const topics=path.topicIds.map(id=>byId.get(id)!);
+---<BaseLayout title={`${path.name} — GradientPath`} description={path.description}><section class="container py-12"><h1 class="text-4xl font-bold">{path.name}</h1><p>{path.description}</p><p>{path.difficulty} · {path.estimatedTotalMinutes} minutes · {topics.length} topics</p><ol class="mt-8 space-y-3">{topics.map((t,i)=><li class="card p-5"><span class="text-sm">Step {i+1}</span><h2 class="text-xl font-semibold"><a href={`/topics/${t.slug}?path=${path.slug}`}>{t.name}</a></h2><p>{t.summary}</p></li>)}</ol><h2 class="text-2xl font-bold mt-8">Expected outcomes</h2><ul>{path.expectedOutcomes.map(o=><li>{o}</li>)}</ul></section></BaseLayout>

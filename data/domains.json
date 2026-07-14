@@ -1,0 +1,56 @@
+[
+  {
+    "id": "math",
+    "slug": "mathematical-foundations",
+    "name": "Mathematical Foundations",
+    "description": "Linear algebra, calculus, probability, optimization, and information theory for ML.",
+    "order": 1,
+    "icon": "function-square",
+    "intro": "The mathematical language used to describe models, uncertainty, and learning."
+  },
+  {
+    "id": "ml",
+    "slug": "classical-machine-learning",
+    "name": "Classical Machine Learning",
+    "description": "Core supervised and unsupervised methods, evaluation habits, and statistical modeling.",
+    "order": 2,
+    "icon": "line-chart",
+    "intro": "A practical bridge from mathematical objectives to models trained from data."
+  },
+  {
+    "id": "dl",
+    "slug": "deep-learning",
+    "name": "Deep Learning",
+    "description": "Neural network components, training algorithms, representation learning, and architectures.",
+    "order": 3,
+    "icon": "network",
+    "intro": "The mechanisms that let layered differentiable models learn useful representations."
+  },
+  {
+    "id": "nlp",
+    "slug": "natural-language-processing",
+    "name": "Natural Language Processing",
+    "description": "Text representations and sequence modeling concepts used before and inside LLMs.",
+    "order": 4,
+    "icon": "text",
+    "intro": "Methods for turning language into structured signals that models can learn from."
+  },
+  {
+    "id": "llm",
+    "slug": "large-language-models",
+    "name": "Large Language Models",
+    "description": "Transformer-based language modeling, alignment, retrieval, and adaptation.",
+    "order": 5,
+    "icon": "sparkles",
+    "intro": "The connected concepts behind modern generative language systems."
+  },
+  {
+    "id": "systems",
+    "slug": "ai-systems-and-evaluation",
+    "name": "AI Systems and Evaluation",
+    "description": "Serving, efficiency, measurement, and retrieval evaluation for deployed AI.",
+    "order": 6,
+    "icon": "gauge",
+    "intro": "How models behave when measured, optimized, and deployed in real systems."
+  }
+]
